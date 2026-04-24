@@ -1,0 +1,6 @@
+{
+  "name": "Chrome History Analytics Dashboard",
+  "description": "Visualize and analyze Chrome browsing history to understand behavioral internet usage patterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
